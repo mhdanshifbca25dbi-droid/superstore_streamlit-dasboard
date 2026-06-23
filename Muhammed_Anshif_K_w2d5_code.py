@@ -15,7 +15,6 @@ df['order_date']=pd.to_datetime(df['order_date'])
 
 with st.sidebar.form('filter_form'):
     st.header("Filters")
-
     regions =st.multiselect(
         "Region",
         options=df['region'].unique(),

@@ -10,7 +10,7 @@ st.set_page_config(
     layout='wide'
 )
 
-df=pd.read_csv(r'..\streamlit_dashboard/cleaned_superstore.csv')
+df=pd.read_csv(r'cleaned_superstore.csv')
 df['order_date']=pd.to_datetime(df['order_date'])
 
 with st.sidebar.form('filter_form'):
@@ -109,6 +109,7 @@ with tab3:
     values='profit',
     hole=0.5,
     title='Profit by Region'
+    
 )
     st.plotly_chart(donut_region, use_container_width=True)
 
